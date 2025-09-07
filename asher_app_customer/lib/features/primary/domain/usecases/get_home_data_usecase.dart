@@ -1,0 +1,19 @@
+// import 'package:aqar_com/src/core/helpers/response_wrapper.dart';
+// import 'package:aqar_com/src/core/usecases/base_use_case.dart';
+// import 'package:aqar_com/src/core/usecases/no_use_case_param.dart';
+// import 'package:injectable/injectable.dart';
+// import '../entities/home_data.dart';
+// import '../repositories/home_repository.dart';
+
+// @lazySingleton
+// class GetHomeDataUsecase
+//     implements BaseUseCase<NoUseCaseParam, Future<ResponseWrapper<HomeData>>> {
+//   final HomeRepository _homeRepository;
+
+//   const GetHomeDataUsecase(this._homeRepository);
+
+//   @override
+//   Future<ResponseWrapper<HomeData>> call(NoUseCaseParam input) async {
+//     return await _homeRepository.getHomeData();
+//   }
+// }

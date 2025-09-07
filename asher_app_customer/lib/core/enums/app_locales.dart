@@ -1,0 +1,4 @@
+enum AppLocales {
+  en,
+  ar
+}

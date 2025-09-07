@@ -1,0 +1,20 @@
+{
+     "error": "error",
+    "this_field_can_not_be_empty": "This field cannot be empty",
+    "email_is_not_valid": "Email is not valid",
+    "password_must_be_at_least_8_characters": "Password must be at least 8 characters",
+    "the_two_passwords_do_not_match": "The two passwords do not match",
+    "invalid_number": "Invalid number",
+    "the_count_must_be_greater_than_or_equal_to_2": "The count must be greater than or equal to 2",
+    "phone_number_must_be_at_least_10_numbers": "Phone number must be at least 9 numbers",
+    "phone_number_must_start_with_05": "Phone number must start with 05",
+    "you_must_agree_to_the_terms_and_conditions": "You must agree to the terms and conditions",
+    "no_internet_connection": "No internet connection",
+    "must_choose":"Must choose",
+    "please_check_your_connection":"Please check your connection",
+    "please_activate_the_location_feature":"please activate the location feature",
+    "today":"Today",
+    "yesterday":"Yesterday",
+    "last_7_days":"Last 7 days"
+
+}
